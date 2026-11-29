@@ -1,0 +1,94 @@
+{
+  "event": "2026 Round 22 Qatar Grand Prix (Lusail International Circuit)",
+  "prediction_label": "PRE-RACE INFORMATION ONLY \u2014 generated AFTER scheduled race start (2026-11-29T16:00:00+00:00); NOT a pre-race freeze",
+  "prediction_generated_utc": "2026-11-29T16:11:12.379286+00:00",
+  "scheduled_race_start_utc": "2026-11-29T16:00:00+00:00",
+  "information_cutoff": "History: 2024 R1\u201324, 2025 R1\u201324, 2026 R1\u2013R21 race+qualifying; Qatar 2026 Qualifying classification + FIA Doc 44 Final Starting Grid (29 Nov 2026 18:00 AST = 15:00 UTC). No Qatar race-session data loaded.",
+  "primary_model": {
+    "estimator": "RandomForestRegressor",
+    "hyperparameters": {
+      "n_estimators": 200,
+      "max_depth": 8,
+      "min_samples_leaf": 3,
+      "random_state": 42,
+      "preprocessing": "median imputer"
+    },
+    "feature_columns": [
+      "avg_finish_last_3",
+      "avg_finish_last_5",
+      "avg_quali_last_3",
+      "points_last_5",
+      "dnf_rate_last_5",
+      "constructor_avg_finish_last_3",
+      "constructor_points_last_5",
+      "is_2026",
+      "grid_position",
+      "qualifying_position",
+      "gap_to_pole_s"
+    ],
+    "target": "finishing_position",
+    "training_rows": 1420,
+    "training_races": 69,
+    "training_span": "2024 R1 \u2013 2026 R21"
+  },
+  "experimental_models": {
+    "GradientBoostingRegressor": {
+      "n_estimators": 100,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "random_state": 42,
+      "preprocessing": "median imputer"
+    },
+    "XGBRegressor": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "objective": "reg:squarederror",
+      "random_state": 42,
+      "preprocessing": "median imputer"
+    },
+    "Ridge": {
+      "alpha": 100.0,
+      "preprocessing": "median imputer + StandardScaler"
+    }
+  },
+  "ranking_method": "predicted_position = unique within-race rank of rf_raw_score ascending; ties broken by official final grid position, then driver code",
+  "grid_checks": [
+    "22 drivers present (matches FIA Doc 44 and FastF1 entry)",
+    "final_grid_position unique and complete P1\u2013P22",
+    "qualifying_position unique and complete P1\u2013P22",
+    "driver codes and car numbers unique",
+    "11 constructors x 2 drivers",
+    "re-derived grid (quali order + documented penalties) == FIA Doc 44 final grid",
+    "promoted by penalties: ['HUL', 'SAI', 'ALB']"
+  ],
+  "primary_refit_reproducible": true,
+  "environment": {
+    "python": "3.13.3",
+    "scikit-learn": "1.9.0",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6"
+  },
+  "protected_raw_sha256_unchanged": {
+    "data/raw/race_results.csv": "6583708f31ad29735f201e6047641a3ec260c2c0fc5f49f71a41a47c1f742a39",
+    "data/raw/qualifying_results.csv": "270a0c3cee6cccbcfb26381a8e8413e90789cdd94cc26d31bbc93fd57aef899d"
+  },
+  "sha256": {
+    "outputs/predictions/qatar_2026_pre_race_prediction.csv": "8ab566093d6d9454f6a2e8322cd2400d4a92638907e1a6904e8bf7f4b71bb8d8",
+    "outputs/predictions/qatar_2026_pre_race_prediction.json": "8c419167b90f50be88eac86dd425d26f7651583f1af9ca19f60bbd5960cc9d8c",
+    "outputs/predictions/qatar_2026_experimental_model_predictions.csv": "cfd7edd69bfefeb6e42fc16941952449a51e606c5674a1c66ab0500fb2950131",
+    "outputs/qatar_2026_model_comparison.csv": "6de622748f333d02975e8c26d7988da6964b3ea9b6cf0e9dc5486b0bc5466e65",
+    "outputs/qatar_2026_feature_importance.csv": "c193d05025a2aac5940092a2108cef12647c2dcbef20f6ed4acfd3e409be98b9",
+    "data/processed/qatar_2026/modeling_dataset_through_r21.csv": "531943ce8fe5c5b4a7b027e39e872e385ed79fcc0bc2b1b99c57975d184a45f4",
+    "data/raw/qatar_2026/qatar_2026_official_starting_grid.csv": "14aef926f8f9b3788278ee805c74d34f713e1c0e5665df488a56b1ae4843267b",
+    "data/raw/qatar_2026/qatar_2026_qualifying.csv": "64fc091c9fb21a1b50c8aaf25654b4992e8114d117d76b8d3b0b889777aa82df",
+    "data/raw/qatar_2026/race_results_2026_r17_r21.csv": "57798b650428e3f6fbe58312578a0fc722a83f4bba47f8d755b30808622e98a9",
+    "data/raw/qatar_2026/qualifying_results_2026_r17_r21.csv": "fb43b2d4f166892fa353dd9e7c54036461a6415dcda66721cc48c80d6bb16525",
+    "src/predict_qatar.py": "92758850f1c07ee832f1324421020a37daf05a578ccd24d1497136688fd07b03",
+    "src/qatar_config.py": "59b7467eefb261e3077cf803a8837e0c378e342bd5ef4ab1cd1faa030724a4b5",
+    "src/qatar_collect.py": "b7abfa530fdfe7c6b5f78c8b39a3b30cb68ff63ffaebbcdba2001312a91a6e0f",
+    "data/raw/qatar_2026/fia_documents/doc36_infringement_car51_impeding_car5.pdf": "8b581056c7baea6825da036a482c9128a194407e08b6b6012a4f2382eac01605",
+    "data/raw/qatar_2026/fia_documents/doc39_provisional_starting_grid.pdf": "5a2067bfeb60d356ef9af0363065e2a0bd6106c9380fa6370050e4b5a7f12682",
+    "data/raw/qatar_2026/fia_documents/doc44_final_starting_grid.pdf": "8c8a2d7dc4ac4ca46beff0e3fa6f902a75beddd6f1e3790adc6623fa05b344dc"
+  }
+}

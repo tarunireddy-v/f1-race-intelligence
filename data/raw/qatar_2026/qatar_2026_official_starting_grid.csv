@@ -1,0 +1,23 @@
+driver,driver_number,full_name,team_fia,qualifying_position,q1,q2,q3,original_grid_position,grid_penalty_places,penalty_reason,penalty_source,final_grid_position
+RUS,63,George Russell,Mercedes-AMG PETRONAS F1 Team,1,1:22.557,1:22.079,1:21.695,1,0,,,1
+ANT,12,Kimi Antonelli,Mercedes-AMG PETRONAS F1 Team,2,1:22.708,1:22.373,1:21.823,2,0,,,2
+NOR,1,Lando Norris,McLaren Mastercard F1 Team,3,1:22.993,1:22.540,1:22.175,3,0,,,3
+PIA,81,Oscar Piastri,McLaren Mastercard F1 Team,4,1:23.165,1:22.615,1:22.245,4,0,,,4
+HAD,6,Isack Hadjar,Oracle Red Bull Racing,5,1:22.858,1:22.344,1:22.291,5,0,,,5
+VER,3,Max Verstappen,Oracle Red Bull Racing,6,1:22.833,1:22.435,1:22.332,6,0,,,6
+LEC,16,Charles Leclerc,Scuderia Ferrari HP,7,1:23.369,1:23.005,1:22.955,7,0,,,7
+LIN,41,Arvid Lindblad,Visa Cash App Racing Bulls F1 Team,8,1:23.438,1:23.071,1:23.032,8,0,,,8
+HAM,44,Lewis Hamilton,Scuderia Ferrari HP,9,1:23.550,1:23.118,1:23.108,9,0,,,9
+LAW,30,Liam Lawson,Visa Cash App Racing Bulls F1 Team,10,1:24.100,1:23.127,1:23.134,10,0,,,10
+BEA,87,Oliver Bearman,TGR Haas F1 Team,11,1:23.819,1:23.367,,11,0,,,11
+GAS,10,Pierre Gasly,BWT Alpine F1 Team,12,1:23.675,1:23.568,,12,0,,,12
+BOR,5,Gabriel Bortoleto,Audi Revolut F1 Team,13,1:23.985,1:23.654,,13,0,,,13
+COL,43,Franco Colapinto,BWT Alpine F1 Team,14,1:24.274,1:23.659,,14,0,,,14
+CAM,51,Rafael Camara,TGR Haas F1 Team,15,1:24.026,1:23.863,,15,3,Unnecessarily impeding Car 5 (Bortoleto) at Turn 16 in Qualifying - breach of Art. B4.1.1,FIA 2026 Qatar GP Stewards Doc 36 (28 Nov 2026 22:58 local),18
+HUL,27,Nico Hulkenberg,Audi Revolut F1 Team,16,1:23.867,1:23.899,,16,0,,,15
+SAI,55,Carlos Sainz,Atlassian Williams F1 Team,17,1:24.370,,,17,0,,,16
+ALB,23,Alexander Albon,Atlassian Williams F1 Team,18,1:24.552,,,18,0,,,17
+ALO,14,Fernando Alonso,Aston Martin Aramco F1 Team,19,1:24.710,,,19,0,,,19
+STR,18,Lance Stroll,Aston Martin Aramco F1 Team,20,1:25.250,,,20,0,,,20
+BOT,77,Valtteri Bottas,Cadillac Formula 1 Team,21,1:25.363,,,21,0,,,21
+PER,11,Sergio Perez,Cadillac Formula 1 Team,22,1:25.799,,,22,5,Causing a collision (with Car 51) at the previous round,FIA 2026 Las Vegas GP Stewards Doc 61 (cited on Qatar Doc 44),22

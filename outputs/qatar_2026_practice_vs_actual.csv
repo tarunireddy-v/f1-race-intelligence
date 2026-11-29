@@ -1,0 +1,23 @@
+driver,predicted_position,final_grid_position,classified_position,status,FP1_position,FP2_position,FP3_position,practice_single_lap_rank,FP2_long_run_median_s,practice_single_lap_rank_reranked_classified,rf_rank_reranked_classified,actual_rank_classified,fp2_long_run_rank_within_lr_subset,rf_rank_within_lr_subset,actual_rank_within_lr_subset,practice_abs_error_single_lap,rf_abs_error,closer_to_actual,classification_source
+ANT,1,2,1.0,Finished,1.0,1,1,1.0,88.408,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,tie,provisional
+RUS,2,1,2.0,Finished,2.0,2,2,2.0,88.7395,2.0,2.0,2.0,2.0,2.0,2.0,0.0,0.0,tie,provisional
+PIA,5,4,3.0,Finished,5.0,4,7,6.0,89.45,6.0,5.0,3.0,6.0,5.0,3.0,3.0,2.0,RF,provisional
+VER,4,6,4.0,Finished,6.0,5,3,4.0,89.106,4.0,4.0,4.0,4.0,4.0,4.0,0.0,0.0,tie,provisional
+NOR,3,3,5.0,Finished,4.0,3,6,5.0,89.065,5.0,3.0,5.0,3.0,3.0,5.0,0.0,2.0,practice,provisional
+HAM,7,9,6.0,Finished,8.0,8,9,8.0,,8.0,7.0,6.0,,,,2.0,1.0,RF,provisional
+LEC,8,7,7.0,Finished,7.0,7,5,7.0,,7.0,8.0,7.0,,,,0.0,1.0,practice,provisional
+HAD,6,5,8.0,Finished,3.0,6,4,3.0,89.186,3.0,6.0,8.0,5.0,6.0,6.0,5.0,2.0,RF,provisional
+LAW,9,10,9.0,Lapped,14.0,9,10,12.0,89.85300000000001,11.0,9.0,9.0,7.0,7.0,7.0,2.0,0.0,RF,provisional
+BOR,13,13,10.0,Lapped,11.0,11,12,10.0,90.0075,9.0,12.0,10.0,8.0,8.0,8.0,1.0,2.0,practice,provisional
+BEA,14,11,11.0,Lapped,17.0,18,13,15.0,,14.0,13.0,11.0,,,,3.0,2.0,RF,provisional
+HUL,15,15,12.0,Lapped,13.0,13,11,13.0,91.039,12.0,14.0,12.0,9.0,9.0,9.0,0.0,2.0,practice,provisional
+COL,10,14,13.0,Lapped,12.0,15,16,14.0,,13.0,10.0,13.0,,,,0.0,3.0,practice,provisional
+GAS,12,12,14.0,Lapped,10.0,12,14,11.0,,10.0,11.0,14.0,,,,4.0,3.0,RF,provisional
+SAI,17,16,15.0,Lapped,18.0,16,18,18.0,91.184,17.0,16.0,15.0,10.0,11.0,10.0,2.0,1.0,RF,provisional
+CAM,16,18,16.0,Lapped,15.0,17,15,16.0,91.7235,15.0,15.0,16.0,12.0,10.0,11.0,1.0,1.0,tie,provisional
+ALB,18,17,17.0,Lapped,16.0,14,19,17.0,91.3585,16.0,17.0,17.0,11.0,12.0,12.0,1.0,0.0,RF,provisional
+PER,21,22,18.0,Lapped,21.0,22,22,22.0,,19.0,18.0,18.0,,,,1.0,0.0,RF,provisional
+BOT,22,21,19.0,Lapped,22.0,21,21,21.0,92.9665,18.0,19.0,19.0,13.0,13.0,13.0,1.0,0.0,RF,provisional
+LIN,11,8,,Retired,9.0,10,8,9.0,89.73599999999999,,,,,,,,,n/a (retired),provisional
+ALO,19,19,,Retired,,19,17,19.0,,,,,,,,,,n/a (retired),provisional
+STR,20,20,,Retired,20.0,20,20,20.0,,,,,,,,,,n/a (retired),provisional
